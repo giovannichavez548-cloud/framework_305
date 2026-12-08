@@ -1,0 +1,18 @@
+.tablero {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    border: 10px solid brown;
+
+    background-color: white;
+
+    background-image:
+        conic-gradient(
+            black 25%,
+            white 0 50%,
+            black 0 75%,
+            white 0
+        );
+
+    background-size: 100px 100px;
+}
